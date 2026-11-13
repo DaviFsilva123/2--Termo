@@ -1,8 +1,28 @@
+
 body {
     background-color: #dad6d5;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     margin: 0;
 }
+
+
+* {
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+
+
+
+body {
+    background-color: #dad6d5;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0;
+}
+
+
 
 body > header {
     padding: 10px 10px 20px;
@@ -137,6 +157,17 @@ section {
     justify-content: flex-start;
     font-size: 25px;
     color: #a38c6f;
+}
+
+
+.links-footer {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.links-footer{
+    display: flex;
+    justify-content: flex-start;
 }
 
 .links-footer {

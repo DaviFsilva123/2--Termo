@@ -1,0 +1,385 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+span {
+    color: greenyellow;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    object-fit: cover;
+}
+
+
+p {
+    margin-top: 0;
+}
+
+
+h3 {
+    color: white;
+}
+
+p {
+    color: white;
+    line-height: 1.5;
+}
+
+.botao-play {
+    background-color: greenyellow;
+    color: #000;
+    border-radius: 17px;
+    padding: 12px 22px;
+    font-weight: bold;
+}
+
+.marca {
+    padding: 12px 20px;
+}
+
+.Nostalgia {
+    color: white;
+    font-size: 28px;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 15px 30px 25px;
+}
+
+header a {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+.botao-sobre {
+    background-color: greenyellow;
+    color: #000;
+    padding: 10px 22px;
+    border-radius: 15px;
+}
+
+
+.sec1 {
+    background-color: rgb(2, 22, 2);
+    min-height: 450px;
+    padding: 55px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.texto-sec1 {
+    flex: 1;
+}
+
+.texto-sec1 h1 {
+    font-size: clamp(32px, 4vw, 52px);
+    line-height: 1.05;
+    margin-bottom: 20px;
+}
+
+.texto-sec1 p {
+    max-width: 500px;
+}
+
+.data {
+    color: greenyellow;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.efeito {
+    color: gray;
+}
+
+.img_nostalgia {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img_nostalgia img {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+
+.sec2 {
+    padding: 80px 8%;
+}
+
+.sec2 h2 {
+    font-size: 34px;
+    line-height: 1.15;
+}
+
+.sec2 > p:not(.data) {
+    color: #aaa;
+    max-width: 650px;
+}
+
+.desenhos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+    margin-top: 35px;
+}
+
+.desenho-classico img {
+    width: 100%;
+    height: 300px;
+}
+
+
+
+
+
+
+.sec3 {
+    padding: 70px 8%;
+    background-color: rgb(2, 22, 2);
+}
+
+.faixa-especial {
+    text-align: center;
+    color: greenyellow;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.titulo-centralizado {
+    text-align: center;
+    font-size: 32px;
+}
+
+.texto-centralizado {
+    text-align: center;
+    color: #aaa;
+}
+
+.herois {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.heroi img {
+    width: 100%;
+    height: 300px;
+}
+
+.heroi p {
+    font-size: 12px;
+    font-weight: bold;
+    margin: 18px 0 5px;
+}
+
+.heroi h3 {
+    margin-bottom: 0;
+}
+
+
+.sec4 {
+    padding: 80px 6%;
+}
+
+.cabecalho {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.header {
+    margin-bottom: 45px;
+}
+
+.subtitulo {
+    color: greenyellow;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.titulo {
+    font-size: clamp(32px, 4vw, 42px);
+    font-weight: 900;
+    line-height: 1.1;
+    text-transform: uppercase;
+    letter-spacing: -0.5px;
+}
+
+
+
+.desenhos-ano {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 35px 45px;
+    align-items: center;
+}
+
+
+
+.card-personagem {
+    background-color: greenyellow;
+    color: #000;
+    min-height: 380px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    overflow: hidden;
+}
+
+.card-personagem h2 {
+    color: white;
+    font-size: 30px;
+    margin: 10px 0 14px;
+}
+
+.card-personagem img {
+    width: 300px;
+    max-width: 100%;
+    height: 300px;
+}
+
+
+
+.texto-item {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.number {
+    color: greenyellow;
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.categoria {
+    color: greenyellow;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.item-title {
+    color: white;
+    font-size: 18px;
+    font-weight: 800;
+    margin: 0;
+}
+
+
+
+.gravity-card {
+    min-height: 420px;
+}
+
+.gravity-card img {
+    width: 300px;
+    height: 300px;
+}
+
+.gravity-texto {
+    align-self: center;
+}
+
+
+
+.sec5 {
+    min-height: 240px;
+    padding: 45px 20px;
+    background-color: rgb(2, 22, 2);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.fim {
+    margin-bottom: 10px;
+}
+
+.nunca {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.ALGUMAS {
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    width: 100%;
+    min-height: 180px;
+    padding: 35px 6%;
+    background-color: #000;
+}
+
+.Nostalgias {
+    font-size: 22px;
+    margin: 0;
+}
+
+.texto-f {
+    max-width: 450px;
+}
+
+.texto-f p {
+    margin-bottom: 10px;
+}
+
+.Desenvolvido {
+    color: gray;
+    font-size: 13px;
+}
+
+.redes {
+    display: flex;
+    gap: 20px;
+}

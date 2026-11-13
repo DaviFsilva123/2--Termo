@@ -194,3 +194,46 @@ SELECT * FROM cliente WHERE id_cliente = @id_cliente_teste;
 -- 16. Crie uma categoria temporária chamada 'Excluir Depois' e remova-a.
 INSERT INTO categoria (nome) VALUES ('Excluir Depois');
 DELETE FROM categoria WHERE nome = 'Excluir Depois';
+
+-- 17. Tente inserir um produto com id_categoria = 9999.
+-- Qual restrição impediu a operação?
+INSERT INTO produto (nome, preco, id_categoria) VALUES ('Produto Teste', 10.00, 9999);
+-- A restrição que impediu a operação foi a Foreign Key (FK) que referencia a tabela de categorias. Como não existe uma categoria com id_categoria = 9999, o banco de dados bloqueou a inserção do produto para manter a integridade referencial entre as tabelas produto e categoria.  
+
+-- 18. Tente cadastrar um cliente usando 'ana@email.com'.
+-- Qual restrição impediu a operação?
+INSERT INTO cliente (nome, email, telefone, cidade, ativo) VALUES ('Ana Teste', 'ana@email.com', 19000000000, 'Teste Cidade', TRUE);
+-- A restrição que impediu a operação foi a Unique Key (UK) que referencia a coluna email. Como o email 'ana@email.com' já existe na tabela de clientes, o banco de dados bloqueou a inserção para manter a unicidade dos emails.
+
+-- 19. Tente criar um pedido com id_cliente = 9999.
+-- Qual restrição impediu a operação?
+iNSERT INTO pedido (id_cliente, data_pedido, valor_total, status_pedido) VALUES (9999, NOW(), 0.00, 'PENDENTE');
+-- A restrição que impediu a operação foi a Foreign Key (FK) que referencia a tabela de clientes. Como não existe um cliente com id_cliente = 9999, o banco de dados bloqueou a inserção do pedido para manter a integridade referencial entre as tabelas pedido e cliente.
+
+-- 20. Escreva em comentários a diferença entre os três erros anteriores.
+-- A diferença entre os três erros anteriores está relacionada ao tipo de restrição que foi violada em cada caso:
+-- 1. No caso do produto com id_categoria = 9999, a violação ocorreu devido à Foreign Key (FK) que garante a integridade referencial entre as tabelas produto e categoria. O banco de dados bloqueou a inserção porque não havia uma categoria correspondente.
+-- 2. No caso do cliente com email '
+
+-- PARTE E - DESAFIO COMPLETO COM TRANSAÇÃO
+
+-- 21. Inicie uma transação.
+
+
+-- 22. Dentro dela, cadastre um cliente, um pedido e dois itens relacionados.
+
+
+-- 23. Faça uma consulta com JOIN comprovando que os registros existem
+--     enquanto a transação está aberta.
+
+
+-- 24. Execute ROLLBACK e depois use SELECT para provar que o cadastro foi desfeito.
+
+
+-- 25. Repita o processo com novos dados e finalize usando COMMIT.
+--     Depois consulte os registros persistidos.
+
+
+-- DESAFIO EXTRA
+-- 26. Escolha uma situação realista do SmartCoffee que exija INSERT + UPDATE
+--     ou UPDATE + DELETE lógico. Descreva a regra de negócio e implemente.
