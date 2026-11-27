@@ -224,11 +224,24 @@ group by c.nome;
 -- Em uma transação, cadastre nova locação, reduza o estoque em 1 com condição de estoque positivo, faça SELECT para conferir e finalize com COMMIT.
 -- Identifique como evitar registrar locação sem unidade disponível.
 
-
+-- para evitar registrar locação sem unidade disponível, podemos utilizar uma condição no UPDATE que só permita a redução do estoque se a quantidade_disponivel for maior que 0. Caso contrário, a transação não será concluída e o estoque não será alterado.
+-- select quantidade_disponivel from jogo where id_jogo = 1;
+START TRANSACTION;
+INSERT INTO locacao (data_retirada, data_prevista, status_locacao, id_cliente, id_jogo, id_plataforma) VALUES 
+(NOW(), '2024-06-20', 'ABERTA', 1, 1, 1);
+UPDATE jogo SET quantidade_disponivel = quantidade_disponivel - 1 
+WHERE id_jogo = 1 AND quantidade_disponivel > 0;
+SELECT * FROM locacao;
+COMMIT;
 
 
 -- 23. ROLLBACK
 -- Inicie transação; altere propositalmente o estoque de um jogo; consulte antes e depois; faça ROLLBACK e comprove o retorno ao valor original.
+
+START TRANSACTION;
+update jogo set quantidade_disponivel = quantidade_disponivel - 1 where id_jogo = 1;
+select quantidade_disponivel from jogo where id_jogo = 1;
+ROLLBACK;
 
 -- 24. SAVEPOINT
 -- Altere estoques de dois jogos dentro de uma transação. Após a primeira alteração, crie SAVEPOINT. Desfaça somente a segunda com ROLLBACK TO
