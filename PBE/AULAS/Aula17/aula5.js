@@ -18,7 +18,7 @@ function adicionarMaquinacomValidacao (novaMaquina) {
     console.log(`[SUCESSO] Maquina '${novaMaquina.nome}' adicionada com sucesso!`);
     return true;
     
-    
+
     
 }
 
