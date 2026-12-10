@@ -16,5 +16,11 @@
     "nome": "Prensa 50T",
     "setor": "Estamparia",
     "status": "operacional"
+  },
+  {
+    "id": 5,
+    "nome": "Guilhotina Hidraulica",
+    "setor": "Corte",
+    "status": "operacional"
   }
 ]
