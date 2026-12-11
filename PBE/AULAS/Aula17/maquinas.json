@@ -16,11 +16,5 @@
     "nome": "Prensa 50T",
     "setor": "Estampagem Pesada",
     "status": "manutencao"
-  },
-  {
-    "id": 5,
-    "nome": "Guilhotina Hidraulica",
-    "setor": "Corte",
-    "status": "operacional"
   }
 ]

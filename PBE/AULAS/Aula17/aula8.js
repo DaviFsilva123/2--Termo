@@ -23,7 +23,7 @@ function removerMaquina(id) {
         return false;
     }
     //Remove 1 item a partir do índice encontrado
-    const [maquinaRemovida] = maquinas.splice(indice, 1)
+    const [maquinaRemovida] = maquinas.splice(indice, 1) // O splice serve para apagar e determinar a quantidade de objetos consecutivos que desejo excluir do JSON.
 
     salvarMaquinas(maquinas);
     console.log(`[SUCESSO] Maquina'${maquinaRemovida.nome}' (ID: ${maquinaRemovida.id}) foi excluida`);

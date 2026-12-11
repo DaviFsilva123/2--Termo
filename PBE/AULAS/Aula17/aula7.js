@@ -22,21 +22,25 @@ function AtualizarMaquina(id, dadosAtualizados) {
     if (indice === -1) {
         console.warn(`[AVISO] Maquina com ID ${id} nao foi encontrada.`)
         return false;
-    }
+    } // O indice === -1 valida se realmente o arquivo JSON é uma array, pois uma array começa na posição 0
+
     // Trava:
     if ('id' in dadosAtualizados && dadosAtualizados.id !== id) {
         console.warn("[SEGURANCA] Tentativa de alterar o ID bloqueada. O ID original foi mantido.");
         delete dadosAtualizados.id;
-    }
-    // Mesclar dados atualizados com antigos
+    }// Esta linha serve para atualizar os campos que estão presentes no arquivo JSON, por isso o ID 888 não pode ser apagado, poque ele não existe. 
+
+   
     maquinas[indice] = {
-        ...maquinas[indice],
-        ...dadosAtualizados
-    };
+        ...maquinas[indice], // analisa o array inteiro
+        ...dadosAtualizados // Verifica os dados atualizados
+    }; // ... Mescla dados atualizados com dados antigos
+
     salvarMaquinas(maquinas);
     console.log(`[SUCESSO] Maquina ID ${id} atualizada com sucesso`),maquinas[indice];
     return true;
 }
+
 console.log("Teste de atualizacao seguro")
 AtualizarMaquina(3, {
     setor: "Estampagem Pesada",
