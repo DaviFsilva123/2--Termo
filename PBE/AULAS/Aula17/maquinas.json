@@ -14,8 +14,8 @@
   {
     "id": 3,
     "nome": "Prensa 50T",
-    "setor": "Estamparia",
-    "status": "operacional"
+    "setor": "Estampagem Pesada",
+    "status": "manutencao"
   },
   {
     "id": 5,
